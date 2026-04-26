@@ -8,7 +8,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 import torch
 from dataclasses import dataclass
 from logger import logging
-
+from dotenv import load_dotenv
 
 
 # Configure 4-bit quantization
@@ -48,7 +48,7 @@ class MyGemmaModel:
             dtype=torch.bfloat16,
             device="auto",
             quant_config=quant_config,
-            token = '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')
+            token = os.getenv('gated_token'))
         
         logging.info("Model downloaded successfully. Saving model and tokenizer locally...")
         os.makedirs(os.dirname(self.mygemmaconfig.model_path), exist_ok=True)

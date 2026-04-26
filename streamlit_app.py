@@ -6,6 +6,8 @@ from huggingface_hub import snapshot_download
 import os
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 import torch
+from dotenv import load_dotenv
+
 
 
 
@@ -45,7 +47,8 @@ def main():
       torch_dtype=torch.bfloat16,
       device="auto",
       quant_config=quant_config,
-      token = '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')
+      token = os.getenv('gated_token')
+      )
       messages = [
           {
               "role": "system",
