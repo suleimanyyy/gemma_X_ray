@@ -1,18 +1,25 @@
 from flask import Flask, request, render_template, redirect, url_for
 import os
+from src.logger import logging
 
 app = Flask(__name__)
+logging.info("Flask application initialized successfully.")
 
 # Configure upload folder
+logging.info("Configuring upload folder for X-ray images.")
+
 UPLOAD_FOLDER = 'static/uploads'
 app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 
+
 # Ensure upload folder exists
+logging.info(f"Checking if upload folder '{UPLOAD_FOLDER}' exists and creating it if necessary.")
 if not os.path.exists(UPLOAD_FOLDER):
     os.makedirs(UPLOAD_FOLDER)
 
 @app.route('/')
 def index():
+    logging.info("Rendering index page for file upload.")
     return render_template('index.html')
 
 @app.route('/analyze', methods=['POST'])
@@ -62,6 +69,3 @@ def analyze():
     </body>
     </html>
     """
-
-if __name__ == '__main__':
-    app.run(debug=True)
