@@ -1,0 +1,15 @@
+2026-04-14 19:04:29,475 - INFO - Initializing MyGemmaModel with configuration.
+2026-04-14 19:04:29,475 - INFO - Initiating model download...
+2026-04-14 19:04:32,527 - INFO - HTTP Request: HEAD https://huggingface.co/google/medgemma-1.5-4b-it/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-04-14 19:04:33,027 - INFO - HTTP Request: GET https://huggingface.co/api/models/google/medgemma-1.5-4b-it/revision/main "HTTP/1.1 200 OK"
+2026-04-14 19:04:33,658 - INFO - HTTP Request: HEAD https://huggingface.co/google/medgemma-1.5-4b-it/resolve/91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b/model-00002-of-00002.safetensors "HTTP/1.1 302 Found"
+2026-04-14 19:04:33,941 - INFO - HTTP Request: HEAD https://huggingface.co/google/medgemma-1.5-4b-it/resolve/91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b/model-00001-of-00002.safetensors "HTTP/1.1 302 Found"
+2026-04-14 19:04:34,059 - INFO - HTTP Request: GET https://huggingface.co/api/models/google/medgemma-1.5-4b-it/xet-read-token/91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b "HTTP/1.1 200 OK"
+2026-04-14 19:04:34,849 - INFO - HTTP Request: GET https://huggingface.co/api/models/google/medgemma-1.5-4b-it/xet-read-token/91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b "HTTP/1.1 200 OK"
+2026-04-14 19:14:16,695 - INFO - Initializing MyGemmaModel with configuration.
+2026-04-14 19:14:16,696 - INFO - Initiating model download...
+2026-04-14 19:14:19,691 - INFO - HTTP Request: HEAD https://huggingface.co/google/medgemma-1.5-4b-it/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-04-14 19:14:20,120 - INFO - HTTP Request: GET https://huggingface.co/api/models/google/medgemma-1.5-4b-it/revision/main "HTTP/1.1 200 OK"
+2026-04-14 19:14:20,791 - INFO - HTTP Request: HEAD https://huggingface.co/google/medgemma-1.5-4b-it/resolve/91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b/model-00001-of-00002.safetensors "HTTP/1.1 302 Found"
+2026-04-14 19:14:21,176 - INFO - HTTP Request: GET https://huggingface.co/api/models/google/medgemma-1.5-4b-it/xet-read-token/91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b "HTTP/1.1 200 OK"
+2026-04-14 19:14:21,369 - INFO - HTTP Request: HEAD https://huggingface.co/google/medgemma-1.5-4b-it/resolve/91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b/model-00002-of-00002.safetensors "HTTP/1.1 302 Found"

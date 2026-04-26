@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Ray Diagnostic App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <h1>X-Ray Diagnostic Tool</h1>
+        <p>Upload your X-ray image for analysis</p>
+    </header>
+
+    <main>
+        <section class="upload-section">
+            <form action="/analyze" method="post" enctype="multipart/form-data">
+                <label for="xray-image">Select X-Ray Image:</label>
+                <input type="file" id="xray-image" name="xray_image" accept="image/*" required>
+                <button type="submit">Analyze</button>
+            </form>
+        </section>
+
+        <section class="results-section" id="results">
+            <!-- Results will be displayed here -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 X-Ray Diagnostic App</p>
+    </footer>
+</body>
+</html>
